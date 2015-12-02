@@ -20,12 +20,16 @@ Required input is compatible with libSVM. Output is also compatible with libSVM.
 
 ## Performances
 
-Training file 500K records each record 12 features:
+**Training file 500K records each record 12 features:**
+
 Using parallelLibSvm: 2430s
+
 Using libSVM with OpenMP 4 threads: 5729s
 
-Training file 500K records, each record 28 features:
+**Training file 500K records, each record 28 features:**
+
 Using parallelLibSvm: 5316s
+
 Using libSVM with OpenMP 4 threads: 15880s
 
 Comparison performed on:
