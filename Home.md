@@ -65,4 +65,6 @@ Easiest way to do configuration is using terminal based UI for cmake called ccma
 
 ![Example](http://i969.photobucket.com/albums/ae180/markodjurovic/shadowdetection/snapshot1_zpsq9at5itu.png)
 
+Then perform:
 
+`make`
