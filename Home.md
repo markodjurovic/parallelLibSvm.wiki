@@ -33,7 +33,9 @@ Using parallelLibSvm: 5316s
 Using libSVM with OpenMP 4 threads: 15880s
 
 Comparison performed on:
+
 CPU: AMD Athlon II 651 X4, 3Ghz
+
 Graphic card: Radeon R9 270
 
 ## Usage
