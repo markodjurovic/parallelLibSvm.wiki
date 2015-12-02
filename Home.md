@@ -34,5 +34,8 @@ Graphic card: Radeon R9 270
 
 ## Usage
 
+In project root folder there is Configuration.xml file. Edit it, specify mode and kernel type you want to use. Then start it with:
+
+`./parallelLibSvm -training <input_file> <output_file>`
 
 
