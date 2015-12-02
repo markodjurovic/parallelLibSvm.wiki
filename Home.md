@@ -40,8 +40,23 @@ Graphic card: Radeon R9 270
 
 ## Usage
 
-In project root folder there is Configuration.xml file. Edit it, specify mode and kernel type you want to use. Then start it with:
+In project root folder there is Configuration.xml file. Edit it, specify mode and kernel type you want to use. Specify platform and device ID you want to use. Then start it with:
 
 `./parallelLibSvm -training <input_file> <output_file>`
+
+List of supported devices you can get with:
+
+`./parallelLibSvm -list`
+
+
+## Build
+
+### Requirements
+
+* You need appropriate SDK for your OpenCL device.
+* 64bit *nix operating system
+* CMake version 3.0 or above
+* gcc supporting c++11 features (tested with 4.9.2)
+* Make
 
 
