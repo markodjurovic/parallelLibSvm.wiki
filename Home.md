@@ -59,4 +59,10 @@ List of supported devices you can get with:
 * gcc supporting c++11 features (tested with 4.9.2)
 * Make
 
+### Compile
+
+Easiest way to do configuration is using terminal based UI for cmake called ccmake. Configuration for AMD platform and SDK installed in default path, looks something like this:
+
+![Example](http://i969.photobucket.com/albums/ae180/markodjurovic/shadowdetection/snapshot1_zpsq9at5itu.png)
+
 
