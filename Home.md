@@ -1,3 +1,6 @@
+# NOTICE:
+For some reasons on CENTOS 7 it doesn't work with AMD APP SDK version 3. So please use version 2.9
+
 # Parallel libSVM
 
 This is port of libSVM project where OpenCL is used to speed up calculations. This version requires OpenCL 1.2 capable device.
@@ -70,3 +73,6 @@ Do configuration (c), then generate make files (g)
 quit ccmake and then perform:
 
 `make`
+
+# Updates
+10/10/16 removed dependencies to opencv
