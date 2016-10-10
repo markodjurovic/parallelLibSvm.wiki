@@ -76,3 +76,6 @@ quit ccmake and then perform:
 
 # Updates
 10/10/16 removed dependencies to opencv
+
+# Contact:
+Please fill free to contact me on markodjurovic@yahoo.com
